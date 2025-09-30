@@ -6,7 +6,7 @@ This task demonstrates how to group transactional sales data by year/month and c
   Total monthly revenue (SUM of sales amount)
   Monthly order volume (COUNT of unique orders)
 
-### Tools & Technologies
+### Tools & Technologies 
 
 SQL (MySQL / PostgreSQL / SQLite)
 I worked with Mysql
@@ -21,6 +21,7 @@ CREATE TABLE orders (
 
 ### Result
 If you want run in the mysql command line you want commit the lines before result and run the script.
+###
  SELECT
     ->     YEAR(order_date) AS sales_year,
     ->     MONTH(order_date) AS sales_month,
