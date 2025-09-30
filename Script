@@ -1,0 +1,9 @@
+ SELECT
+    ->     YEAR(order_date) AS sales_year,
+    ->     MONTH(order_date) AS sales_month,
+    ->     SUM(amount) AS total_revenue,
+    ->     COUNT(DISTINCT order_id) AS order_volume
+    -> FROM orders
+    -> WHERE YEAR(order_date) = 2025   -- (f) filter for a specific year
+    -> GROUP BY YEAR(order_date), MONTH(order_date)
+    -> ORDER BY sales_year, sales_month;
